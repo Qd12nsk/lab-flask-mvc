@@ -1,0 +1,21 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pycache
+
+# Configuración de IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
